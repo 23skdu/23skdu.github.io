@@ -1,5 +1,24 @@
 [
   {
+    "name": "quarrel-rs",
+    "description": "Apache Arrow based inference engine in Rust",
+    "language": "Rust",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "api",
+      "inference",
+      "inference-engine",
+      "rust"
+    ],
+    "pushed_at": "2026-11-28T22:26:16Z",
+    "updated_at": "2026-11-23T03:46:51Z",
+    "created_at": "2026-11-22T20:11:57Z",
+    "html_url": "https://github.com/23skdu/quarrel-rs",
+    "homepage": "",
+    "size": 824
+  },
+  {
     "name": "BurnNotice",
     "description": "Protocol for detecting/eliminating rogue AI/Agentic systems (whitepaper/code)",
     "language": "Go",
@@ -255,25 +274,6 @@
     "html_url": "https://github.com/23skdu/ShaderCandy",
     "homepage": "",
     "size": 5707
-  },
-  {
-    "name": "quarrel-rs",
-    "description": "Apache Arrow based inference engine in Rust",
-    "language": "Rust",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "api",
-      "inference",
-      "inference-engine",
-      "rust"
-    ],
-    "pushed_at": "2026-11-25T07:05:56Z",
-    "updated_at": "2026-11-23T03:46:51Z",
-    "created_at": "2026-11-22T20:11:57Z",
-    "html_url": "https://github.com/23skdu/quarrel-rs",
-    "homepage": "",
-    "size": 735
   },
   {
     "name": "nrsak-py",
