@@ -26,12 +26,40 @@
       "vector-database",
       "vectors"
     ],
-    "pushed_at": "2026-12-05T00:36:48Z",
+    "pushed_at": "2026-12-05T02:57:09Z",
     "updated_at": "2026-11-25T09:25:41Z",
     "created_at": "2025-12-13T06:29:53Z",
     "html_url": "https://github.com/23skdu/longbow",
     "homepage": "https://github.com/23skdu/longbow",
-    "size": 73693
+    "size": 73858
+  },
+  {
+    "name": "aws-eks-k8s-terraform-template",
+    "description": "aws-eks-k8s-terraform-template",
+    "language": "HCL",
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "pushed_at": "2026-12-05T02:49:38Z",
+    "updated_at": "2026-10-10T17:21:29Z",
+    "created_at": "2026-09-27T19:22:10Z",
+    "html_url": "https://github.com/23skdu/aws-eks-k8s-terraform-template",
+    "homepage": "",
+    "size": 151
+  },
+  {
+    "name": "gke-k8s-terraform-template",
+    "description": "skeleton for Google k8s cluster and GCS bucket for TF state",
+    "language": "Go",
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "pushed_at": "2026-12-05T02:49:38Z",
+    "updated_at": "2026-11-25T09:13:18Z",
+    "created_at": "2023-12-20T00:45:20Z",
+    "html_url": "https://github.com/23skdu/gke-k8s-terraform-template",
+    "homepage": "",
+    "size": 247
   },
   {
     "name": "STONKYSTONKS",
@@ -45,7 +73,7 @@
     "created_at": "2024-03-06T20:06:20Z",
     "html_url": "https://github.com/23skdu/STONKYSTONKS",
     "homepage": "",
-    "size": 67
+    "size": 72
   },
   {
     "name": "gcloud_logs_anomaly_detection",
@@ -62,7 +90,7 @@
     "created_at": "2025-04-10T20:45:38Z",
     "html_url": "https://github.com/23skdu/gcloud_logs_anomaly_detection",
     "homepage": "",
-    "size": 573
+    "size": 909
   },
   {
     "name": "TheLongHardRoad",
@@ -101,7 +129,7 @@
     "created_at": "2026-10-08T05:06:17Z",
     "html_url": "https://github.com/23skdu/terraform_ast",
     "homepage": "",
-    "size": 1295
+    "size": 1310
   },
   {
     "name": "jupyter-template",
@@ -118,7 +146,7 @@
     "created_at": "2023-12-17T08:46:58Z",
     "html_url": "https://github.com/23skdu/jupyter-template",
     "homepage": "",
-    "size": 123
+    "size": 129
   },
   {
     "name": "BurnNotice",
@@ -150,7 +178,7 @@
     "created_at": "2026-05-18T20:56:25Z",
     "html_url": "https://github.com/23skdu/BurnNotice",
     "homepage": "",
-    "size": 1613
+    "size": 1631
   },
   {
     "name": "fletcher",
@@ -168,7 +196,7 @@
     "created_at": "2025-12-26T07:24:51Z",
     "html_url": "https://github.com/23skdu/fletcher",
     "homepage": "",
-    "size": 70088
+    "size": 70091
   },
   {
     "name": "quarrel-rs",
@@ -470,20 +498,6 @@
     "size": 16
   },
   {
-    "name": "gke-k8s-terraform-template",
-    "description": "skeleton for Google k8s cluster and GCS bucket for TF state",
-    "language": "Go",
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "pushed_at": "2026-11-25T07:04:02Z",
-    "updated_at": "2026-11-25T09:13:18Z",
-    "created_at": "2023-12-20T00:45:20Z",
-    "html_url": "https://github.com/23skdu/gke-k8s-terraform-template",
-    "homepage": "",
-    "size": 274
-  },
-  {
     "name": "emlgo",
     "description": "The EML Operator: A Universal Primitive for Continuous Mathematics",
     "language": "Go",
@@ -505,20 +519,6 @@
     "html_url": "https://github.com/23skdu/emlgo",
     "homepage": "",
     "size": 4781
-  },
-  {
-    "name": "aws-eks-k8s-terraform-template",
-    "description": "aws-eks-k8s-terraform-template",
-    "language": "HCL",
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "pushed_at": "2026-11-25T06:59:46Z",
-    "updated_at": "2026-10-10T17:21:29Z",
-    "created_at": "2026-09-27T19:22:10Z",
-    "html_url": "https://github.com/23skdu/aws-eks-k8s-terraform-template",
-    "homepage": "",
-    "size": 142
   },
   {
     "name": "SkullyGulch",
